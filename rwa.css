@@ -1,0 +1,214 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #ffffff; /* White background for the entire page */
+}
+
+/* Header */
+header {
+  background: #4CAF50; /* Green background */
+  color: white;
+  padding: 1em 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+header .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+}
+
+header nav ul li {
+  margin: 0 15px;
+}
+
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+  color: #f0a500; /* Yellow color on hover */
+}
+
+header .cta {
+  background: #f0a500; /* Yellow CTA button */
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+header .cta:hover {
+  background: #e59400; /* Darker yellow on hover */
+}
+
+/* Hero Section */
+.1 {
+  background: background: url('1.jpg') no-repeat center center/cover;
+ 
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 0.5em;
+}
+
+.hero p {
+  margin-bottom: 1.5em;
+}
+
+.hero .buttons a {
+  background: #4CAF50; /* Green background for buttons */
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 0 10px;
+  transition: background 0.3s ease;
+}
+
+.hero .buttons a:hover {
+  background: #45a049; /* Darker green on hover */
+}
+
+/* Quick Info Section */
+.quick-info {
+  background-color: #4CAF50; /* Green background */
+  text-align: center;
+  padding: 50px 20px;
+  color: white; /* White text */
+}
+
+.quick-info h2 {
+  margin-bottom: 20px;
+}
+
+.quick-info .info-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.quick-info .card {
+  background: #ffffff; /* White background for info cards */
+  padding: 20px;
+  border-radius: 5px;
+  text-align: center;
+  width: 200px;
+  transition: transform 0.3s ease;
+}
+
+.quick-info .card:hover {
+  transform: translateY(-10px);
+}
+
+.quick-info .icon {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+/* Services Section */
+.services-section {
+  background-color: #4CAF50; /* Green background for services */
+  padding: 50px 20px;
+  color: white; /* White text */
+}
+
+.services-section .services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* Testimonials Section */
+.testimonials {
+  background: #f0f0f0; /* Light gray background for testimonials */
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.testimonials .testimonial {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 5px;
+  width: 80%;
+}
+
+/* Contact Section */
+.contact {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #ffffff; /* White background for contact section */
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: auto;
+  width: 80%;
+  max-width: 500px;
+}
+
+.contact input, .contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+}
+
+.contact button {
+  background: #4CAF50; /* Green background for button */
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #45a049; /* Darker green on hover */
+}
+
+/* Footer */
+footer {
+  background: #4CAF50;  /* Green background */
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
